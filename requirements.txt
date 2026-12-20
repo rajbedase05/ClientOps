@@ -1,0 +1,6 @@
+Flask
+boto3
+pytest
+moto[ec2,dynamodb,sts]
+python-dotenv
+Werkzeug
